@@ -46,14 +46,6 @@ The two coils are magnetically coupled; they are not connected to each other by 
 ## Important Technical Note
 The exact role of each capacitor and diode depends on the final circuit topology and component connections. Add the verified circuit schematic and actual measured values before treating this repository as final build documentation. This demonstration is **not** a certified smartphone charger. Do not connect a phone or rechargeable battery directly to the receiver output.
 
-## Repository Contents
-Suggested files to add:
-- `Wireless_Power_Transmission_Project_Report.pdf`
-- `Wireless_Power_Transmission_Components_and_Working.pdf`
-- `Circuit-Diagram/` – verified schematic or Multisim screenshots
-- `Project-Photos/` – photographs of the assembled project
-- `Simulation/` – Multisim project files, if available
-
 ## Project Details
 - **Course:** Digital Logic Design (DLD)
 - **Project:** Wireless Power Transmission
